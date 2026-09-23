@@ -1,7 +1,7 @@
-# Política de MCU
+# Família de MCU
 
-Uma família até o S5: STM32F4 ou G4 (Nucleo).
+Uma: STM32F4 ou STM32G4, placa Nucleo.
 
-HAL é andaime. Destino é o registrador e o Reference Manual.
+Datasheet do encapsulamento responde pino e tensão. Reference Manual responde registrador. Programming manual responde fault e stacked frame. HAL é andaime, não a disciplina.
 
-Datasheet do encapsulamento ≠ Reference Manual.
+Arduino como eixo e segundo MCU no S1–S5 estão recusados.

@@ -1,11 +1,9 @@
 # Bancada
 
-Fonte: `Bancada_Hardware_Master.pdf` (19/09/2026). Preços BR set/2026 ±30 %.
+Teto da mesa. Detalhe operacional em Bancada_Hardware_Master.pdf (19/09/2026).
 
-Teto: USB, 5 V, 12 V, 24 V didático. 127/220 V só na tomada da fonte e do ferro.
+Fonte com OCP visível. Primeira energia em 50 mA. DMM com fusível inteiro. Protoboard inspecionada. Ferro com descanso. Nucleo STM32F4 ou G4 + ST-Link. Osciloscópio com banda declarada a partir do S2.
 
-Onda 0: Linux+Git, um Nucleo STM32 F4/G4, protoboard, passivo THT, DMM RMS, fonte **com OCP**, jumpers.
+Tensão: USB, 5 V, 12 V, no máximo 24 V didático. 127/220 V só na tomada da fonte e do ferro.
 
-Onda 1 (depois do caderno de Ohm): scope 50–100 MHz ≥2 ch, lógico, ferro ESD, motor+encoder+driver.
-
-Não comprar: segundo MCU, fonte sem OCP, kit combo, motor de rede, LiDAR no ano 1.
+Fora: kit combo, segunda família de MCU no S1–S5, fonte sem OCP, scope sem banda no manual.
