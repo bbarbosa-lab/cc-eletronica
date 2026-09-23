@@ -1,9 +1,11 @@
 # S7 — Robótica de bancada
 
-**80 h.** Um mecanismo (diferencial, salvo decisão).
+**80 h.** Assume S5 fechado. Um mecanismo — diferencial recomendado.
 
-Odometria honesta antes de SLAM. ROS 2 como barramento. Fail-safe filmado.
+Robô é planta + estimativa + controle + fail-safe. ROS 2 é barramento, não malha.
 
-## Aceite
+Cinemática só do mecanismo da mesa. Odometria calibrada (2 m em linha, 360). Incerteza e viés de IMU. Controle reusa a planta do S5. ROS 2: node, topic, TF, QoS, launch. Fail-safe: morte do nó, perda de pose, E-stop.
 
-Log de pose; erro da reta/giro; matar o nó de controle e filmar a parada.
+Aceite: log de pose; erro da reta/giro; fail-safe observado.
+
+SLAM, LiDAR e visão no núcleo estão em RECUSAS.md.
