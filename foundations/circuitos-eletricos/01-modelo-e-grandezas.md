@@ -1,23 +1,15 @@
 # 01 — Modelo concentrado e grandezas
 
-Antes de KCL existe uma decisão de modelo: o circuito cabe em elementos com tensão entre terminais e corrente nos fios. *Lumped circuit abstraction* (MIT 6.002, aula 1).
+Antes de KCL existe uma decisão de modelo: o circuito cabe em elementos com tensão entre terminais e corrente nos fios, sem onda viajando no cobre. MIT 6.002 chama isso de lumped circuit abstraction (aula 1). EA513 começa por elementos e leis.
 
-Vale quando o tamanho do circuito é muito menor que o comprimento de onda do sinal mais rápido. Em 1 MHz, \(\lambda \approx 300\,\mathrm{m}\). Em 300 MHz a protoboard de 10 cm já não está folgada.
+Vale quando o tamanho do circuito é muito menor que o comprimento de onda do sinal mais rápido. Em 1 MHz, lambda ~ 300 m; protoboard de 10 cm está folgada. Em 50 MHz, cabo de 30 cm já dói (ringing, SPI instável). Este currículo opera no primeiro regime e avisa quando sai dele.
 
-## Quatro grandezas
+Grandezas: q (C), i = dq/dt (A), v (V), p = v i (W). Energia w = integral de p dt. Tensão é diferença. GND é nó físico com caminho, não o zero do software.
 
-| Grandeza | Símbolo | SI |
-|---|---|---|
-| Carga | \(q\) | C |
-| Corrente | \(i = \mathrm{d}q/\mathrm{d}t\) | A |
-| Tensão | \(v\) | V |
-| Potência | \(p = v \cdot i\) | W |
+Convenção receptora: corrente de referência entra no + da tensão. Número negativo não é erro — é álgebra. Fonte de tensão impõe v; fonte de corrente impõe i.
 
-Tensão é **diferença**. GND é nó físico com caminho, não o `0` do software.
+Prefixos de bancada: m, µ, n, p, k, M. Resistor 10 k 5% não é 10000,000 ohm.
 
-## Exercícios
+DMM em tensão: paralelo. DMM em corrente: série. Fonte com OCP em 50 mA na primeira energia.
 
-E1. \(1\,\mu\mathrm{C}\) em \(2\,\mathrm{ms}\): corrente média?
-E2. LED \(2,0\,\mathrm{V}\), \(5\,\mathrm{mA}\): potência e energia em 1 h.
-E3. Por que DMM em V é paralelo e em A é série?
-E4. Quando o modelo concentrado quebra num cabo de 30 cm a 50 MHz?
+Exercícios E1–E5 no arquivo local completo (carga, potência do LED, por que o DMM se liga como se liga, quebra do modelo concentrado em 50 MHz, reescrever "o pino é 3,3 V").
