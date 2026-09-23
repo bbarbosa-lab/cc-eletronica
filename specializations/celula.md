@@ -1,7 +1,15 @@
 # Linha — Célula de automação
 
-Prova: modos, interlock ensaiado, scan medido, critério MCU vs CLP.
+## O que esta linha prova
 
-Não prova NR-12 assinada nem quadro em 127/220 V.
+Máquina de estados com modos. Interlock ensaiado. Scan medido. Critério escrito MCU vs CLP. HMI que mostra modo e alarme — comando com permissão.
 
-Além do gate: diagrama de modos com transições ilegais; ensaio do permissivo; parágrafo da fronteira MCU/CLP.
+## O que não prova
+
+NR-12 assinada. Quadro em 127/220 V. Célula de chão de fábrica sob ART. Ver [LIMITES_LEGAIS.md](../LIMITES_LEGAIS.md).
+
+## Aceite específico além do gate
+
+- Diagrama de modos com transições ilegais escritas.
+- Ensaio "tira o permissivo → saída cai".
+- Parágrafo: por que esta função está no CLP *ou* no MCU.
