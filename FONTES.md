@@ -41,3 +41,16 @@ Não são ementas copiadas. São o que a grade Hardware Master já fechou, confe
 ## O que este arquivo recusa ser
 
 Bibliografia inflada. Cada texto-eixo vive em [extras/bibliografia.md](extras/bibliografia.md) e na ficha do semestre. Se um livro não destrava aceite, não entra.
+
+
+## Recurso visual do README
+
+A captura do KiCad usada no cabeçalho é uma imagem real do editor PCB mostrando o projeto open-source Glasgow.
+
+- Arquivo: [KiCad V6 PCB Full View](https://commons.wikimedia.org/wiki/File:KiCad_V6_PCB_Full_View.png)
+- Autor: Jon Neal.
+- Origem: Wikimedia Commons.
+- Licença: [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
+- Uso: imagem incorporada sem alteração; atribuição e link para a licença são mantidos no README.
+
+Imagens ilustrativas do repositório devem seguir a mesma regra editorial: origem identificável, autoria/licença registradas e nenhuma fotografia sintética apresentada como registro de engenharia real.

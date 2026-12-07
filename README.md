@@ -1,5 +1,21 @@
 # C-Eletrônica
 
+<div align="center">
+
+# HARDWARE · FIRMWARE · SISTEMAS FÍSICOS
+
+**Uma trilha independente de formação complementar para estudantes de Ciência da Computação que desejam compreender, projetar e desenvolver sistemas eletrônicos e embarcados.**
+
+![Captura real do KiCad PCB Editor mostrando o projeto open-source Glasgow](https://upload.wikimedia.org/wikipedia/commons/5/50/KiCad_V6_PCB_Full_View.png)
+
+<sub>Captura real do KiCad V6 — projeto Glasgow. Autor: Jon Neal. Licença <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:KiCad_V6_PCB_Full_View.png">Fonte e atribuição</a>.</sub>
+
+[Currículo](#currículo) · [Matriz de competências](MATRIZ_COMPETENCIAS.md) · [Projetos](projects/README.md) · [Fontes](FONTES.md)
+
+</div>
+
+---
+
 **Hardware Master.** Eletrônica para quem estuda Ciência da Computação.
 
 Currículo **fechado**: uma fundação de circuitos elétricos + oito semestres. Não é awesome-list. Não equivale a diploma de Engenharia Elétrica, Eletrônica ou de Controle e Automação. Não autoriza ART.
@@ -8,9 +24,20 @@ Currículo **fechado**: uma fundação de circuitos elétricos + oito semestres.
 
 Regra de ouro: **explicar o modelo → implementar → medir → induzir falha → documentar a decisão.** LED aceso e tutorial reproduzido não fecham capítulo.
 
-Repositório **privado** enquanto o contrato e o S0/S1 estiverem em revisão.
+Repositório público e independente. O conteúdo é um currículo de estudos, não uma certificação acadêmica ou habilitação profissional.
 
 ---
+
+## Visão geral
+
+| Indicador | Escopo |
+|---|---|
+| Estrutura | Fundação S0 + oito etapas S1–S8 |
+| Carga declarada | ~720 h |
+| Ritmo previsto | 8–12 h/semana |
+| Plataforma de referência | STM32F4 ou STM32G4 |
+| Áreas | Circuitos, eletrônica, firmware, PCB, controle, automação e robótica |
+| Público | Estudantes e egressos de Ciência da Computação |
 
 ## O que este currículo é
 
@@ -30,6 +57,34 @@ Carga declarada: **~720 h** (S0 ~80 h + S1–S8 ~640 h), 8–12 h/semana, parale
 Leia [LIMITES_LEGAIS.md](LIMITES_LEGAIS.md) antes de se apresentar no mercado.
 
 ---
+
+## Arquitetura curricular
+
+A sequência abaixo representa dependências técnicas. Não é uma lista de assuntos intercambiáveis.
+
+```mermaid
+flowchart TD
+    S0["S0 · Circuitos elétricos"] --> S1["S1 · Bancada e analógica"]
+    S1 --> S2["S2 · Digital, instrumentos e MCU"]
+    S2 --> S3["S3 · Firmware e RTOS"]
+    S3 --> S4["S4 · PCB e modelo de controle"]
+    S4 --> S5["S5 · Controle e canal"]
+    S5 --> S6["S6 · Automação"]
+    S5 --> S7["S7 · Robótica"]
+    S6 --> S8["S8 · Capstone"]
+    S7 --> S8
+```
+
+### Método de aprendizagem
+
+```mermaid
+flowchart LR
+    A["Explicar o modelo"] --> B["Implementar"]
+    B --> C["Medir"]
+    C --> D["Induzir uma falha"]
+    D --> E["Documentar a decisão"]
+    E --> A
+```
 
 ## Ordem causal (não é preferência pedagógica)
 
@@ -146,6 +201,14 @@ S6 e S7 podem densificar em paralelo **depois** da malha. Não antes.
 
 ---
 
+## Competências por etapa
+
+A matriz de competências explicita o que é introduzido, aplicado e aprofundado em cada etapa. Ela complementa as fichas sem substituir os critérios de aceite.
+
+Consulte [MATRIZ_COMPETENCIAS.md](MATRIZ_COMPETENCIAS.md).
+
+---
+
 ## Especializações (depois do S5, uma no S8)
 
 | Linha | O que prova | Arquivo |
@@ -185,6 +248,8 @@ S0–S2 não vão à vitrine. O mercado lê o que passar no [QUALITY_GATE.md](QU
 - [QUALITY_GATE.md](QUALITY_GATE.md) — checklist do artefato público
 - [LIMITES_LEGAIS.md](LIMITES_LEGAIS.md) — Crea/ART, NR-10, NR-12
 - [FONTES.md](FONTES.md) — ementas e manuais que fecharam o recorte
+- [MATRIZ_COMPETENCIAS.md](MATRIZ_COMPETENCIAS.md) — competências por etapa
+- [ASSETS.md](ASSETS.md) — origem, autoria e licenças dos recursos visuais
 
 Mesa: [extras/bancada.md](extras/bancada.md).
 Bibliografia: [extras/bibliografia.md](extras/bibliografia.md).

@@ -75,3 +75,37 @@ S0 fasor             → filtro anti-alias, ideia de Z_C(jω)
 ## Segurança da bancada neste S0
 
 USB, 5 V, 12 V. OCP em 50 mA na primeira energia. Sem 127/220 V. Sem motor de rede. Detalhe em [extras/bancada.md](../../extras/bancada.md).
+
+
+## Medição, tolerância e incerteza
+
+O valor calculado é uma previsão baseada em um modelo e em parâmetros nominais. O valor medido depende do componente real, do instrumento, da montagem e das condições do experimento.
+
+Ao registrar uma medição, anote:
+
+- valor nominal e tolerância do componente;
+- instrumento utilizado e resolução selecionada;
+- faixa, unidade e condição de medição;
+- valor previsto e valor observado;
+- diferença absoluta e, quando fizer sentido, erro relativo;
+- fatores que podem explicar a diferença.
+
+Não trate a leitura do instrumento como verdade exata. Resolução do display, exatidão especificada, calibração, carregamento do circuito e repetibilidade são conceitos diferentes.
+
+### Modelo de registro experimental
+
+| Campo | Exemplo de preenchimento |
+|---|---|
+| Grandeza | Tensão no capacitor |
+| Previsão | Resultado calculado pelo modelo RC |
+| Medição | Valor observado no instrumento |
+| Instrumento | DMM ou osciloscópio, modelo e faixa |
+| Condições | Alimentação, carga e temperatura se relevante |
+| Diferença | Medido − previsto |
+| Interpretação | Tolerância, carregamento, parasitas ou erro de montagem |
+
+### Exercício adicional
+
+Escolha três resistores com tolerância conhecida. Meça cada um, compare com o valor nominal e calcule o intervalo permitido pela tolerância. Explique se as medições são compatíveis com a especificação.
+
+Este exercício complementa os capítulos existentes; não substitui nem altera os aceites do S0.

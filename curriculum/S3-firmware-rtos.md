@@ -21,13 +21,29 @@ Até aqui o programa é um laço. Máquina e robô são vários prazos ao mesmo 
 | Update e SWD de campo | SWD aberto é o canal que o threat model do S5 aponta |
 | Threat model mínimo do canal local | Recusa do dashboard aberto |
 
+## Análise temporal e escalonabilidade
+
+Além de conhecer a API do RTOS, o estudante deve conseguir caracterizar o comportamento temporal da aplicação.
+
+Conceitos a introduzir:
+
+- tempo de execução (WCET como estimativa ou limite documentado);
+- período, deadline e tempo de resposta;
+- latência de interrupção e latência de ativação de task;
+- jitter de liberação e de execução;
+- prioridades preemptivas e inversão de prioridade;
+- bloqueio por seção crítica e mutex;
+- análise introdutória de escalonabilidade para tarefas periódicas.
+
+Não é necessário provar formalmente todos os sistemas. É necessário declarar hipóteses, medir o que for mensurável e identificar o que a medição não garante.
+
 ## Prática obrigatória
 
-Três tasks, fila, watchdog. Overflow de stack induzido. Driver de sensor em pasta própria.
+Três tasks, fila, watchdog. Overflow de stack induzido. Driver de sensor em pasta própria. Medir período observado, latência e jitter de pelo menos uma tarefa periódica.
 
 ## Aceite
 
-Diagrama de tasks com deadline medido; parágrafo "fila cheia"; log da falha de stack.
+Diagrama de tasks com períodos, prioridades e deadlines; medições de latência/jitter; parágrafo "fila cheia"; log da falha de stack. Inclua as condições e limitações das medições.
 
 ## Texto-eixo
 

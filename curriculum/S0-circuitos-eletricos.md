@@ -34,3 +34,30 @@ Lista do ACEITE.md. Fonte com OCP. DMM. Protoboard. DMM fecha o S0 resistivo e o
 ## Texto-eixo
 
 Nilsson & Riedel (caps. até 1ª/2ª ordem + senoidal). Horowitz & Hill como consulta. Aulas EA513 / 6.002 como insumo. Não o Reference Manual — isso é S1/S2.
+
+
+## Como estudar e registrar os resultados
+
+Para cada exercício relevante, siga o mesmo ciclo:
+
+1. Desenhe o circuito e identifique nós, ramos, referências e polaridades.
+2. Declare as hipóteses do modelo (componentes ideais ou não, regime permanente ou transitório).
+3. Resolva à mão antes de simular.
+4. Registre valores nominais e tolerâncias.
+5. Simule quando isso ajudar a verificar a previsão.
+6. Monte em baixa tensão, com fonte limitada em corrente.
+7. Meça e compare com a previsão.
+8. Explique diferenças observadas sem atribuí-las automaticamente a erro do instrumento.
+
+### Registro mínimo de cada experimento
+
+- Esquema do circuito e valores dos componentes.
+- Equações utilizadas e resultado previsto com unidades.
+- Instrumento, faixa e resolução.
+- Resultado medido.
+- Diferença entre previsão e medição.
+- Hipótese para explicar a diferença.
+
+### Critério de interpretação
+
+Uma diferença entre teoria e bancada não invalida automaticamente o modelo. Primeiro verifique tolerância, condições iniciais, resistência interna do instrumento, contatos, parasitas e limites do modelo adotado.
