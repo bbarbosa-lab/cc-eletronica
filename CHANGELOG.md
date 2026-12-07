@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-07 — proposta v1.1 (aguardando revisão)
+## 2026-12-07 — v1.1
 
 - Repaginação do README com captura real do KiCad e atribuição CC BY-SA 4.0.
 - Inclusão de diagramas Mermaid para arquitetura curricular e método de aprendizagem.
